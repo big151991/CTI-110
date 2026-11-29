@@ -1,4 +1,4 @@
-# P4LAB1_Hamilton, Brandon
+# P4LAB1_LastnameFirstname
 # CTI-110
 #
 # Pseudocode:
